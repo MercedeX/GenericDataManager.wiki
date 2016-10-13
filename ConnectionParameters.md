@@ -1,5 +1,3 @@
-# ConnectionParameters
-
 This structure is used to pass the information about the model and the connection string. 
 
 ```csharp
