@@ -6,7 +6,7 @@
 **Release Notes**
 * [version 1.5.5](https://github.com/MercedeX/GenericDataManager/wiki/Release-Notes-for-version-1.5.5)
 
-Technical Detail
+**Technical Detail**
 * [Internal Tables](https://github.com/MercedeX/GenericDataManager/wiki/Internal-Tables)
 
 **GenericDataManager v2.0**
