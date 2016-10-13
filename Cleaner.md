@@ -13,5 +13,7 @@ There are 4 cleaning strategies introduced for the cleaner:
 * **Least recently used**: Cleaner will actually check the how long some DbContext has not been used. If they haven't been used for a long time (You can specify a "minimum age" until which the cleaner will not consider the DbContext). Chances are that they will not be used and if there are repositories using the context, they might not have been disposed properly.
 
 ## Properties affecting Cleaner 
-You can control how often the cleaner will do its job by specifying the HeartBeat property which needs a TimeSpan in the ExecutionPolicy. The strategy for periodic disposal of DbContext can be specified with the PeriodicDisposalStrategy property of execution policy.
+You can control how often the cleaner will do its job by specifying the following properties
+* **HeartBeat** property which needs a TimeSpan object. This specifies how often the cleaner should scan the DbContext list.
+* **PeriodicDisposalStrategy** The strategy for periodic disposal of DbContext can be specified here. If you do not specify , the Destroy When Not in Use will be used.
 
