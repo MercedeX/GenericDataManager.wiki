@@ -1,4 +1,5 @@
-# Planned for version 2.0
+version 2.0 is available as nuget package with alpha mode. Currently the testing is in progress. There are changes made where necessary so use it carefully. 
+
 
 ## New Features
 * Policy based data manager is introduced which offers fine grain control
