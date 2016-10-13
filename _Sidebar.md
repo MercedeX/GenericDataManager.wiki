@@ -1,4 +1,5 @@
 * [Home](https://github.com/MercedeX/GenericDataManager/wiki/GenericDataManager)
+* [How to use?](https://github.com/MercedeX/GenericDataManager/wiki/How-To-Use)
 * [Performance and Unit Testing](https://github.com/MercedeX/GenericDataManager/wiki/Performance-and-Unit-Testing)
 * [Important Interfaces](https://github.com/MercedeX/GenericDataManager/wiki/Interfaces)
 
