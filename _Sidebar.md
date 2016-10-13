@@ -1,3 +1,4 @@
+* [Generic Data Manager](https://github.com/MercedeX/GenericDataManager/wiki/GenericDataManager)
 * [Performance and Unit Testing](https://github.com/MercedeX/GenericDataManager/wiki/Performance-and-Unit-Testing)
 * [Important Interfaces](https://github.com/MercedeX/GenericDataManager/wiki/Interfaces)
 
