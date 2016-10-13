@@ -3,7 +3,7 @@
 In previous version the cleaning is performed using a timer. It was okay as long as the app is a desktop based. As soon as it is used in web application, the timer signals are not received timely and sometimes not received at all. This caused the connections to pile up and are only disposed when a request is made to a page. _Timers are actually not recommended in ASP.NET applications as they are only "alive" when the requests are being made. If no requests are made for a long time web apps are as good as dead._
 
 ## How it works
-From this version, a demon thread "Demon: GenericDataManager Cleaner" is introduced. It is a separate background thread with low priority. It keeps checking for the DbContext objects not in use and closes them. As it is a separate thread so  it works perfectly in the ASP.NET also. When the DataManager is disposed, it instructs the cleaner to dispose off all the DbContext objects. 
+From this version (2.0), a demon thread "Demon: GenericDataManager Cleaner" is introduced. It is a separate background thread with low priority. When it is time for cleaning, it scans the list of DbContext objects that can be disposed. Once it identifies the disposable ones, it will dispose then and removing their entry from the list. As it is a separate thread so  it works perfectly in the ASP.NET also even if the requests are not made frequently. When the DataManager is disposed, it instructs the cleaner to dispose off all the DbContext objects. 
 
 ## Cleaning Strategies
 There are 4 cleaning strategies introduced for the cleaner:
