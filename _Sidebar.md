@@ -8,10 +8,10 @@
 
 **Technical Detail**
 * [Internal Tables](https://github.com/MercedeX/GenericDataManager/wiki/Internal-Tables)
+* [The Cleaner](https://github.com/MercedeX/GenericDataManager/wiki/Cleaner)
 
 **GenericDataManager v2.0**
 * [Features and Notes](https://github.com/MercedeX/GenericDataManager/wiki/Generic-Data-Manager-v-2.0-(alpha))
-* [The Cleaner](https://github.com/MercedeX/GenericDataManager/wiki/Cleaner)
 
 **Common Objects**
 * [QuickLock](https://github.com/MercedeX/GenericDataManager/wiki/QuickLock)
