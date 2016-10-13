@@ -1,5 +1,3 @@
-# Cleaner
-## Motivation
 In previous version the cleaning is performed using a timer. It was okay as long as the app is a desktop based. As soon as it is used in web application, the timer signals are not received timely and sometimes not received at all. This caused the connections to pile up and are only disposed when a request is made to a page. _Timers are actually not recommended in ASP.NET applications as they are only "alive" when the requests are being made. If no requests are made for a long time web apps are as good as dead._
 
 ## How it works
