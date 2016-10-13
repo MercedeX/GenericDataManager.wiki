@@ -1,2 +1,1 @@
-___________
 Please report the features you want or issues you encounter. Your feedback means alot. You can use the issue tracker of GitHub or you can [contact me](mailto:suheylz@hotmail.com) if you have any specific queries
