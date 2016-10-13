@@ -1,6 +1,9 @@
-* [Generic Data Manager](https://github.com/MercedeX/GenericDataManager/wiki/GenericDataManager)
+* [Home](https://github.com/MercedeX/GenericDataManager/wiki/GenericDataManager)
 * [Performance and Unit Testing](https://github.com/MercedeX/GenericDataManager/wiki/Performance-and-Unit-Testing)
 * [Important Interfaces](https://github.com/MercedeX/GenericDataManager/wiki/Interfaces)
+
+**Release Notes**
+* [version 1.5.5](https://github.com/MercedeX/GenericDataManager/wiki/Release-Notes-for-version-1.5.5)
 
 **GenericDataManager v2.0**
 * [Features and Notes](https://github.com/MercedeX/GenericDataManager/wiki/Generic-Data-Manager-v-2.0-(alpha))
