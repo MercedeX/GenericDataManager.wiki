@@ -1,6 +1,6 @@
 These are UnitOfWork related interfaces. When you call the Repository you can obtain anyone of them. It is a good practice to Dispose() them when you are not using it so that they can be removed and associated connection may be closed.
 
-_from version 2, please refer to the cleaner documentation to see how they should be disposed off by the Data Manager._ 
+_from version 2, please refer to the [cleaner documentation](https://github.com/MercedeX/GenericDataManager/wiki/Cleaner) to see how they should be disposed off by the Data Manager._ 
 
 ## IEntityWriter
 Provides functions that change the state of the database by adding, changing or removing the data.
