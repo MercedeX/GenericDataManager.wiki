@@ -1,3 +1,5 @@
+_Please note that this example uses the policy based data manager not the legacy one. This data manager is available in version 2.0 (alpha stage at the moment)._
+
 ## 1. Install it
 There are 3 ways in which you can add the Generic DataManager to your project:
 
@@ -16,11 +18,11 @@ Simple threaded app or multi threaded, you have to create a data manager first. 
 			"MyModel"
 		      );   // no csdl or similar extension
 	
- var manager = new DataManager(connection, new ExecutionPolicy());  // Use the default policy
+ var manager = new DataManagerWithPolicy(connection, new ExecutionPolicy());  // Use the default policy
    
 ```
 
-## 2. Use it
+## 3. Use it
 Once you have created your data manager, you can start using it
 ```csharp
             
@@ -38,5 +40,5 @@ Once you have created your data manager, you can start using it
    } // as soon as Dispose is called on repository the DataManager will take care of the rest. 
 ```
 
-## 2. Dispose it
+## 4. Dispose it
 Once you are done using it, call the dispose of data manager. 
