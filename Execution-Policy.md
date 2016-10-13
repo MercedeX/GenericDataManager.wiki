@@ -1,5 +1,3 @@
-## Execution Policy
-
 Previously the data manager used to be a black monolithic mass from outer space that just gives you IUnitOfWork implementations for your entity with you having no knowledge or control over its working. The Legacy Data Manager behaves just that way as all the functionality is backed into it.  
 
 From version 2, Execution policies are introduced that will be used to control the working and behavior of the Data Managers. This does not affect the legacy data manager which will continue to behave the same way. The new data manager DataManagerWithPolicy has been introduced that accepts a policy with which you can control its working and behavior.
