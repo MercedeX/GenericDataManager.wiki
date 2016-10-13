@@ -1,7 +1,7 @@
 * [Home](https://github.com/MercedeX/GenericDataManager/wiki)
 * [How to use?](https://github.com/MercedeX/GenericDataManager/wiki/How-To-Use)
 * [Performance and Unit Testing](https://github.com/MercedeX/GenericDataManager/wiki/Performance-and-Unit-Testing)
-* [UnitOfWork Implementation](https://github.com/MercedeX/GenericDataManager/wiki/Interfaces)
+* [UnitOfWork Implementation](https://github.com/MercedeX/GenericDataManager/wiki/UnitOfWork-Implementation)
 
 **Release Notes**
 * [version 1.5.5](https://github.com/MercedeX/GenericDataManager/wiki/Release-Notes-for-version-1.5.5)
