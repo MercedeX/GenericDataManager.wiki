@@ -1,4 +1,3 @@
-### Release Notes for version 1.5.5
 - Fixed: sometimes the QuickLock is already in locked state on creation from worker threads 
 - Fixed: "Cannot start a new transaction" on DbContext when multiple threads are involved
 - Fixed: "There is already an open DataReader" when one thread is iterating over a list and other threads try to access
