@@ -12,3 +12,4 @@
 
 **Common Objects**
 * [QuickLock](https://github.com/MercedeX/GenericDataManager/wiki/QuickLock)
+* [ConnectionParameters](https://github.com/MercedeX/GenericDataManager/wiki/ConnectionParameters)
