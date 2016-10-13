@@ -28,4 +28,4 @@ var  qlock = new QuickLock(TimeSpan.FromSeconds(30));  //wait for 30 seconds aft
 *I’m omitting the actual thread creation and stuff but it already gives you the idea of how to use it.*
 
 ***
-_from version 2.0 and onward, the QuickLock does not throw exception. It either waits for the lock or fails in which case it would return false. It also introduces a property IsLocked to check if the lock can be set or not._
+## Changes in version 2Important from version 2.0 and onward, the QuickLock does not throw exception. It either waits for the lock or fails in which case it would return false. It also introduces a property IsLocked to check if the lock can be set or not._
