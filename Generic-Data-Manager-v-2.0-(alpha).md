@@ -1,5 +1,6 @@
-version 2.0 is available as nuget package with alpha mode. Currently the testing is in progress. There are changes made where necessary so use it carefully. 
-
+Version 2.0 is available as a [nuget package](https://www.nuget.org/packages/GenericDataManager/2.0.0.5-alpha) with alpha mode. 
+____
+_Currently the testing is in progress. A bug fix may require a code change that might affect the way it is used. So use it with care. Should you encounter any issue, please report it using the [issue tracker](https://github.com/MercedeX/GenericDataManager/issues)_
 
 ## New Features
 * Policy based data manager is introduced which offers fine grain control
