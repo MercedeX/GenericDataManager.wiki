@@ -1,1 +1,1 @@
-Please report the features you want or issues you encounter. Your feedback means alot. You can use the issue tracker of GitHub or you can [contact me](mailto:suheylz@hotmail.com) if you have any specific queries
+If you have a suggestion or an issue to report, please use the [issue tracker](https://github.com/MercedeX/GenericDataManager/issues). Your feedback means alot and it helps me to provide even better.  [contact me](mailto:suheylz@hotmail.com) if you have any specific queries.
