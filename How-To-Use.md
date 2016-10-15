@@ -1,12 +1,19 @@
-_Please note that this example uses the policy based data manager not the legacy one. This data manager is available in version 2.0 (alpha stage at the moment)._
+There are 4 simple steps you need to follow:
 
 ## 1. Install it
 There are 3 ways in which you can add the Generic DataManager to your project:
 
  - Use the nuget package [GenericDataManager](https://www.nuget.org/packages/GenericDataManager) to install
  - Use the command `PM> Install-Package GenericDataManager` from package console
- - Download the source I have placed here and compile it yourself *(only if you have a lot of free time :) )*
+ - Download the source I have placed here and compile it yourself *(if you have a lot of free time :) )*
 
+and add the following 3 necessary using  clauses.
+
+```csharp
+using GenericDataManager;
+using GenericDataManager.Common;
+using GenericDataManager.Interfaces;
+```
 
 ## 2. Create it
 Simple threaded app or multi threaded, you have to create a data manager first. You should have only one data manager in your application.
@@ -42,4 +49,4 @@ Once you have created your data manager, you can start using it
 ```
 
 ## 4. Dispose it
-Once you are done using it, call the dispose of data manager. 
+Once you are done using it, call the Dispose() of **IDataRepositoryProvider** implemented by data manager. 
