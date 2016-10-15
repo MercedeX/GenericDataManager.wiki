@@ -17,8 +17,9 @@ Simple threaded app or multi threaded, you have to create a data manager first. 
  			"Server=myServer; Database=myDataBase; User Id=myuserName; Password=myPassword;",   
 			"MyModel"
 		      );   // no csdl or similar extension
-	
- var manager = new DataManagerWithPolicy(connection, new ExecutionPolicy());  // Use the default policy
+ var policy = new ExecutionPolicy();    // Use the default policy	
+
+ var manager = new DataManagerWithPolicy(connection, policy) as IDataRepositoryProvider; 
    
 ```
 
